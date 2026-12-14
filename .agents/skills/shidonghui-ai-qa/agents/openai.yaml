@@ -1,0 +1,4 @@
+interface:
+  display_name: "石董会 AI 问答复刻"
+  short_description: "搭建微信小程序和 WeKnora Lite 个人知识库问答"
+  default_prompt: "使用 $shidonghui-ai-qa，基于我自己的知识和微信小程序复刻石董会 AI 问答，先做可验收的测试闭环。"
